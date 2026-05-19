@@ -1,0 +1,19 @@
+{
+  "severity_to_id": {
+    "low": 0,
+    "medium": 1,
+    "high": 2,
+    "critical": 3
+  },
+  "id_to_severity": {
+    "0": "low",
+    "1": "medium",
+    "2": "high",
+    "3": "critical"
+  },
+  "targets": {
+    "classification": "severity",
+    "regression": "risk_score",
+    "anomaly_detection": "anomaly_injected"
+  }
+}
